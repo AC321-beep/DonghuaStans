@@ -1,0 +1,8 @@
+{
+    "name": "DonghuaStans",
+    "description": "Donghua (Chinese Animation)",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/refs/heads/builds/plugins.json"
+    ]
+}
