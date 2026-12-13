@@ -1,0 +1,438 @@
+[
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Adfree.cs3",
+        "status": 1,
+        "version": 14,
+        "name": "Adfree",
+        "internalName": "Adfree",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Blocks pop-up.",
+        "fileSize": 27705,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "iconUrl": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/refs/heads/master/Adfree/Icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-7d2b2b82462e7c445564d55836e3923e0217e0de58fc6445a79bef951868dc93"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Anichi.cs3",
+        "status": 3,
+        "version": 2,
+        "name": "Anichi",
+        "internalName": "Anichi",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Anime streams from Anichi",
+        "fileSize": 57905,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=allanimenews.com&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-2e426de2451e088e64d2a0fc0503ca0ebdbe6dcdea3dc6bdb2dabcf3721310dc"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Anim4i.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "Anim4i",
+        "internalName": "Anim4i",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Donghua & Anime streams from Anime4i",
+        "fileSize": 37071,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "AsianDrama",
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=anime4i.com&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-94af475718450c30b89b0af3b418f1adffbf77c01b5586de6a478adeb204ac4d"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Animekhor.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "Animekhor",
+        "internalName": "Animekhor",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Donghua & Anime streams from Animekhor",
+        "fileSize": 122973,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animekhor.org&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-c93ed79f01138e66ef81d7b0b76346d731878e3db8cb458ebbe006dc9785cd81"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/AnimeKill.cs3",
+        "status": 1,
+        "version": 1,
+        "name": "AnimeKill",
+        "internalName": "AnimeKill",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Chinese Anime (Donghua) and Short Drama online free with English subtitles on AnimeKill.",
+        "fileSize": 94897,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=animekill.com&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-26b363861bbdef4cafd5b65f2f698211199b158c6b673ce4e5e2d7482c550be0"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Animexin.cs3",
+        "status": 1,
+        "version": 8,
+        "name": "Animexin",
+        "internalName": "Animexin",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Donghua & Anime streams from Animexin",
+        "fileSize": 82218,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://icon.horse/icon/animexin.dev",
+        "apiVersion": 1,
+        "fileHash": "sha256-70dfc477ae5c1b155930ea74af29ea9dbbf28503e89aa4857b54375b23d54501"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/ChikiAnimation.cs3",
+        "status": 1,
+        "version": 7,
+        "name": "ChikiAnimation",
+        "internalName": "ChikiAnimation",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Donghua, Comic & AI Anime streams from ChikiAnimation (2D + 3D)",
+        "fileSize": 67351,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=chikianimation.com&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-6862e470d81f73b15cc79b28622194c11d732cde4d6bca92302a4770bb796b8e"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Comix.cs3",
+        "status": 1,
+        "version": 6,
+        "name": "Comix",
+        "internalName": "Comix",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Read Comics, Manga, Manhwa & Manhua from Comix.Custom reader with Auto-Resume, a quick chapter jump menu, and smart tap zones (tap screen edges to scroll, or tap the bottom centre/righ edge when at the end of a chapter to load the next).",
+        "fileSize": 94095,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "Anime",
+            "Others"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=comix.to&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-ef42106724645040f3f46d595f7474c63eca8d545b3328f80a4aa08ebdaa775d"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Donghuafun.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "Donghuafun",
+        "internalName": "Donghuafun",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Donghua (Chinese Animation)",
+        "fileSize": 79047,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://donghuafun.com/template/shoutu45/assets/images/logo-1.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-1fb0b326e73722e015381e16c55dcd577000c1f46848765dad57689e6eb2c204"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/DonghuaStream.cs3",
+        "status": 1,
+        "version": 13,
+        "name": "DonghuaStream",
+        "internalName": "DonghuaStream",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Donghua (Multi-Source)",
+        "fileSize": 96482,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://donghuastream.org/wp-content/uploads/2023/05/Donghua-Stream--1024x1024.jpeg",
+        "apiVersion": 1,
+        "fileHash": "sha256-b33a0da70b708e74467140cafab9befc677318075af35739aed854d9abce03a5"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/DonghuaWorld.cs3",
+        "status": 1,
+        "version": 10,
+        "name": "DonghuaWorld",
+        "internalName": "DonghuaWorld",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Donghua & Anime streams from DonghuaWorld",
+        "fileSize": 93213,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "Movie",
+            "Comic"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=donghuaworld.com&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-446736c5d01812bd7800176db61c317759880a97f25fad9db8b4c29b4f326903"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/DongSub.cs3",
+        "status": 1,
+        "version": 3,
+        "name": "DongSub",
+        "internalName": "DongSub",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Donghua & Anime streams from Dongsub",
+        "fileSize": 39832,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "Donghua",
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dongsub.net&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-bf03cb264c08bf76dcd36ca81d11b107295e9b8e7b2fdb0d0335d8cdac0d493b"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/FootballReplays.cs3",
+        "status": 1,
+        "version": 4,
+        "name": "FootballReplays",
+        "internalName": "FootballReplays",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Football Match Replays & Highlights",
+        "fileSize": 68420,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "Sports"
+        ],
+        "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.footreplays.com/&size=128",
+        "apiVersion": 1,
+        "fileHash": "sha256-528f40cf984bc1d31549d0b2af04bb0b3189f7b4eddcc0a7b177874ed5f4194d"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/Kisskh.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "Kisskh",
+        "internalName": "Kisskh",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Mostly Asian Content ",
+        "fileSize": 32977,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "AsianDrama",
+            "Anime"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.nl&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-c28261cb07fa45e0d391d5ca93e555bc7bf981246533385d1d9c10c2c1ebdcdb"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/LiveSports.cs3",
+        "status": 1,
+        "version": 11,
+        "name": "LiveSports",
+        "internalName": "LiveSports",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Premium Live Sports Events (Livesports + SportsZone)",
+        "fileSize": 85610,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "Live"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/refs/heads/master/LiveSports/Icon.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-1e94af699a238173665dbe38f8bc75c9cc3083b33c23e95598b88c8982ca1b33"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/LMAnime.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "LMAnime",
+        "internalName": "LMAnime",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Chinese anime (Donghua) on LMANIME with Multi-subtitles.",
+        "fileSize": 60863,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://lmanime.com/wp-content/uploads/2022/09/cropped-site-icon-192x192.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-a1b3e55ab5487376812abdd6b9ae093940468751cbc12348262c301b973320d5"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/LuciferDonghua.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "LuciferDonghua",
+        "internalName": "LuciferDonghua",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Donghua from Multi-Source",
+        "fileSize": 76667,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "iconUrl": "https://i0.wp.com/luciferdonghua.in/wp-content/uploads/2022/12/cropped-lucifer-donghua-DP-192x192.webp",
+        "apiVersion": 1,
+        "fileHash": "sha256-4c16aec4b0e27369fa08bd526f09399c101a3c8cbd6a8b84105a21fc657598e8"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/MangaManhwa.cs3",
+        "status": 3,
+        "version": 3,
+        "name": "MangaManhwa",
+        "internalName": "MangaManhwa",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Read Manga, Manhwa & Manhua from 20+ sources",
+        "fileSize": 246694,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "Manga",
+            "Manhwa"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=asurascans.com&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-34ac65ebddc1656828309b0a4016e00d7c8cd2ee1af37b0db39e1e74dbe62e36"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/MyAnimeLive.cs3",
+        "status": 1,
+        "version": 5,
+        "name": "MyAnimeLive",
+        "internalName": "MyAnimeLive",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Chinese Anime (English Sub)",
+        "fileSize": 18507,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "Anime"
+        ],
+        "iconUrl": "https://static.everythingmoe.com/icons/myanimelive.png",
+        "apiVersion": 1,
+        "fileHash": "sha256-1de1f1e78277135a20f3e122a69161f81b9cda879d43f207f31f2af62630db29"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/NarulDonghua.cs3",
+        "status": 1,
+        "version": 2,
+        "name": "NarulDonghua",
+        "internalName": "NarulDonghua",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch Chinese Donghua & Anime with Multi-Sub \u2014 English, Indo, Portuguese, Bengali, Spanish, Thai, Turkish & Vietnamese \u2014 from Narul Donghua",
+        "fileSize": 146679,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "zh",
+        "tvTypes": [
+            "Anime",
+            "Movie"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=naruldonghua.com&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-c63d4e17a24d7776034468d2b989e9bb50a8e38c2babe0756fe8ef1eb5c5d317"
+    },
+    {
+        "url": "https://raw.githubusercontent.com/AC321-beep/DonghuaStans/builds/ReelFren.cs3",
+        "status": 1,
+        "version": 7,
+        "name": "ReelFren",
+        "internalName": "ReelFren",
+        "authors": [
+            "AC321-beep"
+        ],
+        "description": "Watch short dramas from 50+ providers (Reelshort,Happyshort, Shorten, DramaBox, WeTV, iQIYI etc.)",
+        "fileSize": 111407,
+        "repositoryUrl": "https://github.com/AC321-beep/DonghuaStans",
+        "language": "en",
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "AsianDrama"
+        ],
+        "iconUrl": "https://www.google.com/s2/favicons?domain=reelfren.net&sz=256",
+        "apiVersion": 1,
+        "fileHash": "sha256-5ffcb678855663060abae15cc521381d59c50824b711b04130779d396d42ecbe"
+    }
+]
